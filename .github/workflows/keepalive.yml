@@ -1,10 +1,10 @@
 name: Keep the EquiRise preview awake
 
 # Render's free plan puts a web service to sleep after about 15 minutes without visits.
-# This visits one light page of the preview every 10 minutes. No secrets are used.
+# This visits one light page of the preview every 5 minutes. No secrets are used.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions: {}
